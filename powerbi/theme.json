@@ -1,0 +1,18 @@
+{
+  "name": "Law Firm Analytics",
+  "dataColors": ["#1F3A5F", "#2A9D8F", "#8D99AE", "#E9C46A", "#C8553D", "#457B9D", "#6D6875", "#A8DADC"],
+  "background": "#FFFFFF",
+  "foreground": "#222222",
+  "tableAccent": "#1F3A5F",
+  "good": "#2A9D8F",
+  "neutral": "#E9C46A",
+  "bad": "#C8553D",
+  "maximum": "#1F3A5F",
+  "center": "#E9C46A",
+  "minimum": "#C8553D",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#222222" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#444444" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 24, "color": "#1F3A5F" }
+  }
+}

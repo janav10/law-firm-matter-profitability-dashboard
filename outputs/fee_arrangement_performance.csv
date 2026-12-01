@@ -1,0 +1,6 @@
+fee_arrangement,matters,billing_realization,effective_rate,standard_rate,avg_budget_consumed_closed,margin_closed
+Hourly,2098,0.958,817.0,853.0,1.093,0.474
+Discounted Hourly,1260,0.862,732.0,849.0,1.119,0.417
+Capped Fee,616,0.828,695.0,840.0,1.111,0.382
+Fixed Fee,872,0.825,693.0,840.0,1.113,0.377
+Blended Rate,465,0.811,689.0,849.0,1.118,0.374

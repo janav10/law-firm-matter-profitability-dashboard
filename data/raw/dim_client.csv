@@ -1,0 +1,301 @@
+client_id,client_name,industry,relationship_partner_id,client_tier
+C1000,Apex Biosciences Inc.,Life Sciences,1011,Emerging
+C1001,Apex Biosciences LLC,Life Sciences,1020,Core
+C1002,Apex Foods,Retail & Consumer,1023,Strategic
+C1003,Apex Foods Inc.,Retail & Consumer,1025,Strategic
+C1004,Apex Foods LLC,Retail & Consumer,1011,Emerging
+C1005,Apex Holdings,Financial Services,1006,Core
+C1006,Apex Holdings Corp.,Financial Services,1001,Strategic
+C1007,Apex Holdings Inc.,Financial Services,1005,Emerging
+C1008,Apex Industries,Manufacturing,1002,Emerging
+C1009,Apex Industries LLC,Manufacturing,1026,Core
+C1010,Apex Labs Inc.,Technology,1009,Core
+C1011,Apex Labs LLC,Technology,1025,Strategic
+C1012,Apex Media Corp.,Media,1017,Emerging
+C1013,Apex Media Inc.,Media,1017,Core
+C1014,Apex Partners Corp.,Private Equity Fund,1014,Emerging
+C1015,Apex Partners Inc.,Private Equity Fund,1025,Core
+C1016,Apex Partners LLC,Private Equity Fund,1002,Core
+C1017,Apex Realty Inc.,Real Estate,1003,Core
+C1018,Apex Systems,Technology,1013,Core
+C1019,Apex Systems Corp.,Technology,1012,Emerging
+C1020,Apex Therapeutics Inc.,Life Sciences,1017,Core
+C1021,Bluewater Analytics Corp.,Technology,1023,Core
+C1022,Bluewater Analytics LLC,Technology,1018,Emerging
+C1023,Bluewater Biosciences,Life Sciences,1008,Emerging
+C1024,Bluewater Biosciences LLC,Life Sciences,1010,Emerging
+C1025,Bluewater Capital Inc.,Financial Services,1023,Core
+C1026,Bluewater Energy,Energy,1007,Core
+C1027,Bluewater Foods,Retail & Consumer,1016,Emerging
+C1028,Bluewater Group Corp.,Retail & Consumer,1017,Core
+C1029,Bluewater Holdings Inc.,Financial Services,1023,Strategic
+C1030,Bluewater Holdings LLC,Financial Services,1022,Emerging
+C1031,Bluewater Industries Corp.,Manufacturing,1014,Core
+C1032,Bluewater Industries LLC,Manufacturing,1010,Core
+C1033,Bluewater Labs Corp.,Technology,1012,Emerging
+C1034,Bluewater Labs Inc.,Technology,1013,Core
+C1035,Bluewater Logistics LLC,Manufacturing,1007,Core
+C1036,Bluewater Media,Media,1019,Core
+C1037,Bluewater Media Inc.,Media,1007,Core
+C1038,Bluewater Media LLC,Media,1020,Strategic
+C1039,Bluewater Partners,Private Equity Fund,1023,Emerging
+C1040,Bluewater Realty,Real Estate,1029,Emerging
+C1041,Bluewater Realty Corp.,Real Estate,1004,Core
+C1042,Bluewater Systems LLC,Technology,1023,Core
+C1043,Bluewater Therapeutics Inc.,Life Sciences,1003,Emerging
+C1044,Cedar Biosciences Inc.,Life Sciences,1011,Strategic
+C1045,Cedar Capital LLC,Financial Services,1006,Core
+C1046,Cedar Energy,Energy,1005,Core
+C1047,Cedar Energy Corp.,Energy,1006,Emerging
+C1048,Cedar Energy Inc.,Energy,1002,Core
+C1049,Cedar Foods Inc.,Retail & Consumer,1025,Emerging
+C1050,Cedar Group Inc.,Retail & Consumer,1002,Core
+C1051,Cedar Holdings Corp.,Financial Services,1012,Core
+C1052,Cedar Holdings Inc.,Financial Services,1021,Strategic
+C1053,Cedar Industries,Manufacturing,1030,Core
+C1054,Cedar Logistics Corp.,Manufacturing,1026,Core
+C1055,Cedar Logistics Inc.,Manufacturing,1005,Core
+C1056,Cedar Logistics LLC,Manufacturing,1030,Strategic
+C1057,Cedar Media,Media,1020,Core
+C1058,Cedar Partners Corp.,Private Equity Fund,1006,Core
+C1059,Cedar Partners Inc.,Private Equity Fund,1014,Strategic
+C1060,Cedar Realty LLC,Real Estate,1028,Emerging
+C1061,Cedar Systems Inc.,Technology,1012,Core
+C1062,Cedar Systems LLC,Technology,1006,Emerging
+C1063,Cedar Therapeutics,Life Sciences,1027,Emerging
+C1064,Cedar Therapeutics Inc.,Life Sciences,1029,Strategic
+C1065,Cedar Therapeutics LLC,Life Sciences,1030,Emerging
+C1066,Evergreen Analytics Corp.,Technology,1029,Emerging
+C1067,Evergreen Biosciences LLC,Life Sciences,1027,Core
+C1068,Evergreen Foods,Retail & Consumer,1014,Core
+C1069,Evergreen Foods Corp.,Retail & Consumer,1006,Core
+C1070,Evergreen Foods LLC,Retail & Consumer,1019,Strategic
+C1071,Evergreen Holdings LLC,Financial Services,1007,Core
+C1072,Evergreen Industries LLC,Manufacturing,1015,Emerging
+C1073,Evergreen Labs LLC,Technology,1020,Emerging
+C1074,Evergreen Media Corp.,Media,1029,Strategic
+C1075,Evergreen Media Inc.,Media,1009,Emerging
+C1076,Evergreen Media LLC,Media,1008,Core
+C1077,Evergreen Partners,Private Equity Fund,1023,Emerging
+C1078,Evergreen Partners Corp.,Private Equity Fund,1001,Strategic
+C1079,Evergreen Realty Inc.,Real Estate,1017,Emerging
+C1080,Evergreen Realty LLC,Real Estate,1023,Emerging
+C1081,Evergreen Therapeutics Corp.,Life Sciences,1017,Strategic
+C1082,Granite Analytics Corp.,Technology,1012,Strategic
+C1083,Granite Biosciences,Life Sciences,1025,Emerging
+C1084,Granite Capital Inc.,Financial Services,1012,Core
+C1085,Granite Capital LLC,Financial Services,1022,Core
+C1086,Granite Energy Corp.,Energy,1014,Emerging
+C1087,Granite Foods Corp.,Retail & Consumer,1001,Core
+C1088,Granite Foods Inc.,Retail & Consumer,1016,Core
+C1089,Granite Foods LLC,Retail & Consumer,1002,Core
+C1090,Granite Group,Retail & Consumer,1028,Strategic
+C1091,Granite Holdings Corp.,Financial Services,1019,Emerging
+C1092,Granite Labs,Technology,1012,Core
+C1093,Granite Labs Corp.,Technology,1015,Core
+C1094,Granite Logistics Corp.,Manufacturing,1019,Core
+C1095,Granite Media,Media,1008,Emerging
+C1096,Granite Media Inc.,Media,1009,Strategic
+C1097,Granite Media LLC,Media,1013,Emerging
+C1098,Granite Partners,Private Equity Fund,1008,Emerging
+C1099,Granite Partners Inc.,Private Equity Fund,1023,Emerging
+C1100,Granite Partners LLC,Private Equity Fund,1004,Emerging
+C1101,Granite Realty Corp.,Real Estate,1025,Emerging
+C1102,Granite Realty Inc.,Real Estate,1011,Emerging
+C1103,Granite Realty LLC,Real Estate,1017,Strategic
+C1104,Granite Systems LLC,Technology,1005,Emerging
+C1105,Granite Therapeutics,Life Sciences,1012,Core
+C1106,Harborview Analytics Inc.,Technology,1023,Core
+C1107,Harborview Biosciences Inc.,Life Sciences,1009,Emerging
+C1108,Harborview Capital,Financial Services,1004,Emerging
+C1109,Harborview Capital Inc.,Financial Services,1016,Emerging
+C1110,Harborview Energy,Energy,1005,Core
+C1111,Harborview Energy Corp.,Energy,1010,Core
+C1112,Harborview Energy Inc.,Energy,1014,Core
+C1113,Harborview Energy LLC,Energy,1017,Core
+C1114,Harborview Group,Retail & Consumer,1020,Core
+C1115,Harborview Group Inc.,Retail & Consumer,1021,Strategic
+C1116,Harborview Industries Corp.,Manufacturing,1026,Strategic
+C1117,Harborview Industries LLC,Manufacturing,1002,Emerging
+C1118,Harborview Labs Inc.,Technology,1011,Core
+C1119,Harborview Labs LLC,Technology,1001,Emerging
+C1120,Harborview Logistics,Manufacturing,1001,Core
+C1121,Harborview Logistics Inc.,Manufacturing,1007,Strategic
+C1122,Harborview Logistics LLC,Manufacturing,1018,Core
+C1123,Harborview Realty Corp.,Real Estate,1027,Core
+C1124,Harborview Therapeutics LLC,Life Sciences,1024,Emerging
+C1125,Ironclad Analytics,Technology,1020,Core
+C1126,Ironclad Analytics LLC,Technology,1024,Core
+C1127,Ironclad Capital Inc.,Financial Services,1006,Emerging
+C1128,Ironclad Capital LLC,Financial Services,1026,Emerging
+C1129,Ironclad Energy,Energy,1027,Core
+C1130,Ironclad Energy Inc.,Energy,1003,Strategic
+C1131,Ironclad Foods Corp.,Retail & Consumer,1015,Core
+C1132,Ironclad Group,Retail & Consumer,1025,Strategic
+C1133,Ironclad Group Corp.,Retail & Consumer,1015,Core
+C1134,Ironclad Group LLC,Retail & Consumer,1026,Core
+C1135,Ironclad Industries Inc.,Manufacturing,1029,Emerging
+C1136,Ironclad Industries LLC,Manufacturing,1015,Core
+C1137,Ironclad Labs,Technology,1002,Core
+C1138,Ironclad Labs LLC,Technology,1011,Core
+C1139,Ironclad Logistics Corp.,Manufacturing,1007,Emerging
+C1140,Ironclad Logistics LLC,Manufacturing,1015,Core
+C1141,Ironclad Partners Corp.,Private Equity Fund,1018,Emerging
+C1142,Ironclad Realty Inc.,Real Estate,1014,Emerging
+C1143,Ironclad Realty LLC,Real Estate,1006,Core
+C1144,Ironclad Systems Corp.,Technology,1010,Strategic
+C1145,Ironclad Systems Inc.,Technology,1021,Core
+C1146,Ironclad Systems LLC,Technology,1001,Core
+C1147,Ironclad Therapeutics,Life Sciences,1007,Emerging
+C1148,Ironclad Therapeutics Inc.,Life Sciences,1027,Core
+C1149,Keystone Analytics Corp.,Technology,1003,Emerging
+C1150,Keystone Biosciences Inc.,Life Sciences,1013,Core
+C1151,Keystone Biosciences LLC,Life Sciences,1007,Core
+C1152,Keystone Energy Inc.,Energy,1004,Core
+C1153,Keystone Energy LLC,Energy,1013,Emerging
+C1154,Keystone Foods,Retail & Consumer,1016,Emerging
+C1155,Keystone Group,Retail & Consumer,1006,Core
+C1156,Keystone Group Corp.,Retail & Consumer,1003,Core
+C1157,Keystone Group Inc.,Retail & Consumer,1005,Emerging
+C1158,Keystone Holdings,Financial Services,1020,Core
+C1159,Keystone Holdings Inc.,Financial Services,1026,Emerging
+C1160,Keystone Labs,Technology,1006,Core
+C1161,Keystone Labs Inc.,Technology,1010,Strategic
+C1162,Keystone Logistics Inc.,Manufacturing,1011,Core
+C1163,Keystone Media LLC,Media,1011,Core
+C1164,Keystone Realty,Real Estate,1008,Core
+C1165,Keystone Systems Corp.,Technology,1002,Core
+C1166,Keystone Therapeutics Inc.,Life Sciences,1016,Emerging
+C1167,Lumen Biosciences,Life Sciences,1011,Core
+C1168,Lumen Biosciences Inc.,Life Sciences,1011,Core
+C1169,Lumen Capital,Financial Services,1008,Core
+C1170,Lumen Energy LLC,Energy,1028,Strategic
+C1171,Lumen Foods Corp.,Retail & Consumer,1019,Core
+C1172,Lumen Group Inc.,Retail & Consumer,1013,Core
+C1173,Lumen Industries Corp.,Manufacturing,1007,Core
+C1174,Lumen Labs Corp.,Technology,1025,Strategic
+C1175,Lumen Logistics Corp.,Manufacturing,1027,Emerging
+C1176,Lumen Logistics LLC,Manufacturing,1001,Core
+C1177,Lumen Media,Media,1028,Emerging
+C1178,Lumen Media Corp.,Media,1021,Core
+C1179,Lumen Media LLC,Media,1003,Strategic
+C1180,Lumen Partners LLC,Private Equity Fund,1023,Emerging
+C1181,Lumen Systems LLC,Technology,1004,Core
+C1182,Lumen Therapeutics LLC,Life Sciences,1002,Emerging
+C1183,Meridian Analytics,Technology,1004,Core
+C1184,Meridian Analytics Corp.,Technology,1014,Core
+C1185,Meridian Biosciences Inc.,Life Sciences,1019,Emerging
+C1186,Meridian Capital Corp.,Financial Services,1013,Core
+C1187,Meridian Capital LLC,Financial Services,1004,Core
+C1188,Meridian Energy Inc.,Energy,1006,Emerging
+C1189,Meridian Group Corp.,Retail & Consumer,1026,Emerging
+C1190,Meridian Group Inc.,Retail & Consumer,1029,Emerging
+C1191,Meridian Holdings,Financial Services,1023,Core
+C1192,Meridian Holdings Corp.,Financial Services,1004,Core
+C1193,Meridian Industries,Manufacturing,1025,Emerging
+C1194,Meridian Industries LLC,Manufacturing,1021,Core
+C1195,Meridian Labs,Technology,1016,Emerging
+C1196,Meridian Labs Corp.,Technology,1005,Core
+C1197,Meridian Labs Inc.,Technology,1030,Core
+C1198,Meridian Logistics,Manufacturing,1014,Emerging
+C1199,Meridian Media,Media,1002,Strategic
+C1200,Meridian Media Corp.,Media,1007,Core
+C1201,Meridian Media LLC,Media,1013,Core
+C1202,Meridian Realty Corp.,Real Estate,1002,Emerging
+C1203,Northwind Analytics,Technology,1010,Emerging
+C1204,Northwind Analytics Inc.,Technology,1015,Core
+C1205,Northwind Capital Corp.,Financial Services,1029,Strategic
+C1206,Northwind Capital LLC,Financial Services,1003,Emerging
+C1207,Northwind Energy,Energy,1018,Core
+C1208,Northwind Energy Inc.,Energy,1028,Core
+C1209,Northwind Foods,Retail & Consumer,1025,Core
+C1210,Northwind Group Corp.,Retail & Consumer,1028,Core
+C1211,Northwind Holdings Corp.,Financial Services,1006,Emerging
+C1212,Northwind Logistics Inc.,Manufacturing,1025,Emerging
+C1213,Northwind Logistics LLC,Manufacturing,1030,Emerging
+C1214,Northwind Media Inc.,Media,1010,Core
+C1215,Northwind Partners Corp.,Private Equity Fund,1015,Core
+C1216,Northwind Partners LLC,Private Equity Fund,1016,Core
+C1217,Northwind Realty Corp.,Real Estate,1015,Strategic
+C1218,Northwind Systems,Technology,1009,Core
+C1219,Northwind Systems Corp.,Technology,1030,Core
+C1220,Northwind Systems Inc.,Technology,1029,Strategic
+C1221,Northwind Systems LLC,Technology,1012,Core
+C1222,Pinnacle Capital Inc.,Financial Services,1025,Emerging
+C1223,Pinnacle Foods LLC,Retail & Consumer,1012,Strategic
+C1224,Pinnacle Group Inc.,Retail & Consumer,1024,Core
+C1225,Pinnacle Holdings Inc.,Financial Services,1018,Emerging
+C1226,Pinnacle Holdings LLC,Financial Services,1015,Emerging
+C1227,Pinnacle Labs,Technology,1004,Emerging
+C1228,Pinnacle Labs Inc.,Technology,1020,Core
+C1229,Pinnacle Logistics Corp.,Manufacturing,1010,Emerging
+C1230,Pinnacle Media LLC,Media,1007,Core
+C1231,Pinnacle Partners Inc.,Private Equity Fund,1006,Core
+C1232,Pinnacle Realty Inc.,Real Estate,1030,Core
+C1233,Pinnacle Realty LLC,Real Estate,1004,Core
+C1234,Pinnacle Therapeutics Corp.,Life Sciences,1024,Core
+C1235,Pinnacle Therapeutics Inc.,Life Sciences,1026,Core
+C1236,Pinnacle Therapeutics LLC,Life Sciences,1001,Emerging
+C1237,Redwood Analytics Corp.,Technology,1018,Core
+C1238,Redwood Analytics Inc.,Technology,1018,Core
+C1239,Redwood Biosciences,Life Sciences,1011,Strategic
+C1240,Redwood Capital Corp.,Financial Services,1021,Core
+C1241,Redwood Capital LLC,Financial Services,1013,Core
+C1242,Redwood Energy,Energy,1014,Core
+C1243,Redwood Energy Corp.,Energy,1013,Core
+C1244,Redwood Energy Inc.,Energy,1025,Emerging
+C1245,Redwood Foods Inc.,Retail & Consumer,1019,Emerging
+C1246,Redwood Group,Retail & Consumer,1012,Core
+C1247,Redwood Group LLC,Retail & Consumer,1028,Core
+C1248,Redwood Holdings Corp.,Financial Services,1025,Emerging
+C1249,Redwood Labs,Technology,1028,Emerging
+C1250,Redwood Labs Inc.,Technology,1022,Core
+C1251,Redwood Labs LLC,Technology,1012,Emerging
+C1252,Redwood Logistics,Manufacturing,1024,Emerging
+C1253,Redwood Logistics Corp.,Manufacturing,1010,Emerging
+C1254,Redwood Logistics LLC,Manufacturing,1009,Core
+C1255,Redwood Media Corp.,Media,1014,Strategic
+C1256,Redwood Partners,Private Equity Fund,1030,Strategic
+C1257,Redwood Realty Corp.,Real Estate,1018,Core
+C1258,Redwood Realty LLC,Real Estate,1012,Core
+C1259,Redwood Systems Inc.,Technology,1014,Core
+C1260,Redwood Therapeutics,Life Sciences,1009,Core
+C1261,Redwood Therapeutics Inc.,Life Sciences,1020,Core
+C1262,Silverline Analytics,Technology,1011,Emerging
+C1263,Silverline Biosciences Corp.,Life Sciences,1017,Strategic
+C1264,Silverline Capital Inc.,Financial Services,1012,Core
+C1265,Silverline Energy Inc.,Energy,1010,Emerging
+C1266,Silverline Foods,Retail & Consumer,1030,Emerging
+C1267,Silverline Group,Retail & Consumer,1011,Emerging
+C1268,Silverline Group Inc.,Retail & Consumer,1003,Emerging
+C1269,Silverline Industries LLC,Manufacturing,1012,Emerging
+C1270,Silverline Labs Corp.,Technology,1016,Core
+C1271,Silverline Logistics Inc.,Manufacturing,1003,Core
+C1272,Silverline Logistics LLC,Manufacturing,1010,Core
+C1273,Silverline Media Corp.,Media,1005,Core
+C1274,Silverline Media Inc.,Media,1016,Emerging
+C1275,Silverline Realty LLC,Real Estate,1022,Core
+C1276,Silverline Systems,Technology,1030,Core
+C1277,Silverline Systems Inc.,Technology,1012,Core
+C1278,Summit Analytics LLC,Technology,1026,Core
+C1279,Summit Biosciences,Life Sciences,1007,Core
+C1280,Summit Biosciences Corp.,Life Sciences,1024,Strategic
+C1281,Summit Capital,Financial Services,1017,Emerging
+C1282,Summit Energy,Energy,1023,Core
+C1283,Summit Foods Corp.,Retail & Consumer,1023,Emerging
+C1284,Summit Foods Inc.,Retail & Consumer,1016,Emerging
+C1285,Summit Foods LLC,Retail & Consumer,1008,Core
+C1286,Summit Group Corp.,Retail & Consumer,1016,Core
+C1287,Summit Holdings,Financial Services,1025,Emerging
+C1288,Summit Holdings LLC,Financial Services,1030,Core
+C1289,Summit Industries,Manufacturing,1028,Emerging
+C1290,Summit Industries Corp.,Manufacturing,1006,Strategic
+C1291,Summit Labs,Technology,1018,Emerging
+C1292,Summit Logistics,Manufacturing,1004,Emerging
+C1293,Summit Logistics LLC,Manufacturing,1021,Core
+C1294,Summit Media LLC,Media,1030,Core
+C1295,Summit Partners,Private Equity Fund,1002,Emerging
+C1296,Summit Realty Inc.,Real Estate,1020,Core
+C1297,Summit Systems Corp.,Technology,1029,Core
+C1298,Summit Systems LLC,Technology,1026,Core
+C1299,Summit Therapeutics Corp.,Life Sciences,1012,Core

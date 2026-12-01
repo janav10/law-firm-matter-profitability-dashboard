@@ -1,0 +1,5 @@
+aging_bucket,invoices,outstanding
+0-30 days,590,6221648.0
+31-60 days,325,3199761.0
+61-90 days,74,650768.0
+90+ days,91,898739.0

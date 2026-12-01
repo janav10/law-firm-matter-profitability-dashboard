@@ -1,0 +1,121 @@
+timekeeper_id,timekeeper_name,title,practice_group,office,standard_rate,cost_rate,annual_target_hours
+1001,Devon Pemberton,Partner,Litigation,Chicago,1340,523.27,1800
+1002,Elliot Montague,Partner,Mergers & Acquisitions,Chicago,1265,499.95,1800
+1003,Drew Valdez,Partner,Private Equity,New York,1300,523.52,1800
+1004,Parker Fairbanks,Partner,Intellectual Property,New York,1330,486.1,1800
+1005,Emerson Lindqvist,Partner,Real Estate,Chicago,1175,454.73,1800
+1006,Blake Hargrove,Partner,Tax,"Washington, DC",1400,561.28,1800
+1007,Cameron Brennan,Partner,Labor & Employment,New York,1205,428.66,1800
+1008,Blake Sorensen,Partner,Finance,San Francisco,1225,495.97,1800
+1009,Finley Hargrove,Partner,Life Sciences,New York,1310,476.16,1800
+1010,Devon Valdez,Partner,Bankruptcy & Restructuring,Boston,1160,451.28,1800
+1011,Riley Fairbanks,Partner,Litigation,San Francisco,1245,460.67,1800
+1012,Parker Fairbanks,Partner,Mergers & Acquisitions,New York,1490,549.42,1800
+1013,Sasha Okafor,Partner,Private Equity,Boston,1470,520.07,1800
+1014,Cameron Sorensen,Partner,Intellectual Property,San Francisco,1370,541.06,1800
+1015,Elliot Kowalski,Partner,Real Estate,Boston,1150,413.42,1800
+1016,Devon Valdez,Partner,Tax,New York,1375,541.88,1800
+1017,Harper Kowalski,Partner,Labor & Employment,New York,1170,432.4,1800
+1018,Quinn Pemberton,Partner,Finance,Boston,1190,446.41,1800
+1019,Avery Castellano,Partner,Life Sciences,Boston,1470,541.5,1800
+1020,Parker Sorensen,Partner,Bankruptcy & Restructuring,New York,1205,476.1,1800
+1021,Parker Pemberton,Partner,Litigation,Chicago,1310,474.59,1800
+1022,Morgan Lindqvist,Partner,Mergers & Acquisitions,San Francisco,1245,470.57,1800
+1023,Finley Ashworth,Partner,Private Equity,Boston,1310,511.48,1800
+1024,Riley Hargrove,Partner,Intellectual Property,Boston,1275,493.34,1800
+1025,Hayden Lindqvist,Partner,Real Estate,Boston,1125,455.14,1800
+1026,Rowan Sorensen,Partner,Tax,Boston,1445,585.17,1800
+1027,Taylor Takahashi,Partner,Labor & Employment,New York,1205,443.3,1800
+1028,Parker Iverson,Partner,Finance,New York,1210,440.64,1800
+1029,Drew Kowalski,Partner,Life Sciences,Boston,1305,520.66,1800
+1030,Rowan Takahashi,Partner,Bankruptcy & Restructuring,New York,1335,516.34,1800
+1031,Jordan Ramanathan,Counsel,Litigation,Boston,1080,480.27,1800
+1032,Riley Valdez,Counsel,Mergers & Acquisitions,Boston,1050,448.99,1800
+1033,Riley Kowalski,Counsel,Private Equity,Boston,1085,517.31,1800
+1034,Parker Delacroix,Counsel,Intellectual Property,New York,1100,461.93,1800
+1035,Parker Valdez,Counsel,Real Estate,Chicago,1075,455.49,1800
+1036,Devon Valdez,Counsel,Tax,"Washington, DC",1110,504.52,1800
+1037,Drew Nakamura,Counsel,Labor & Employment,Boston,950,428.74,1800
+1038,Taylor Whitaker,Counsel,Finance,Chicago,1100,522.45,1800
+1039,Quinn Kowalski,Counsel,Life Sciences,Boston,1055,486.2,1800
+1040,Casey Sorensen,Counsel,Bankruptcy & Restructuring,San Francisco,1010,471.59,1800
+1041,Sasha Iverson,Senior Associate,Litigation,Boston,830,372.6,1950
+1042,Elliot Hargrove,Senior Associate,Mergers & Acquisitions,Chicago,1010,505.72,1950
+1043,Casey Montague,Senior Associate,Private Equity,Boston,980,471.39,1950
+1044,Hayden Iverson,Senior Associate,Intellectual Property,Boston,880,395.49,1950
+1045,Hayden Montague,Senior Associate,Real Estate,"Washington, DC",825,409.78,1950
+1046,Casey Gallagher,Senior Associate,Tax,New York,1035,484.0,1950
+1047,Quinn Sorensen,Senior Associate,Labor & Employment,New York,865,391.63,1950
+1048,Reese Nakamura,Senior Associate,Finance,"Washington, DC",1005,464.91,1950
+1049,Jordan Fairbanks,Senior Associate,Life Sciences,Boston,900,412.6,1950
+1050,Blake Gallagher,Senior Associate,Bankruptcy & Restructuring,Boston,930,434.55,1950
+1051,Quinn Montague,Senior Associate,Litigation,New York,965,440.11,1950
+1052,Riley Castellano,Senior Associate,Mergers & Acquisitions,Boston,895,440.29,1950
+1053,Taylor Ashworth,Senior Associate,Private Equity,San Francisco,935,453.9,1950
+1054,Emerson Fairbanks,Senior Associate,Intellectual Property,San Francisco,865,429.09,1950
+1055,Parker Okafor,Senior Associate,Real Estate,"Washington, DC",770,364.3,1950
+1056,Morgan Valdez,Senior Associate,Tax,San Francisco,915,467.22,1950
+1057,Hayden Iverson,Senior Associate,Labor & Employment,Boston,780,377.29,1950
+1058,Drew Okafor,Senior Associate,Finance,Boston,980,465.07,1950
+1059,Riley Kowalski,Senior Associate,Life Sciences,"Washington, DC",1080,540.49,1950
+1060,Sasha Mbeki,Senior Associate,Bankruptcy & Restructuring,Boston,905,410.63,1950
+1061,Taylor Mbeki,Senior Associate,Litigation,Boston,975,470.02,1950
+1062,Finley Gallagher,Senior Associate,Mergers & Acquisitions,San Francisco,1025,485.98,1950
+1063,Finley Pemberton,Senior Associate,Private Equity,San Francisco,990,499.65,1950
+1064,Elliot Castellano,Senior Associate,Intellectual Property,Boston,920,456.81,1950
+1065,Hayden Okafor,Senior Associate,Real Estate,Boston,895,435.28,1950
+1066,Riley Fairbanks,Associate,Litigation,Boston,655,323.62,1950
+1067,Harper Brennan,Associate,Mergers & Acquisitions,Boston,850,420.57,1950
+1068,Elliot Whitaker,Associate,Private Equity,Boston,725,359.83,1950
+1069,Parker Kowalski,Associate,Intellectual Property,San Francisco,650,332.97,1950
+1070,Hayden Ashworth,Associate,Real Estate,Chicago,625,340.98,1950
+1071,Rowan Brennan,Associate,Tax,Boston,670,336.18,1950
+1072,Finley Pemberton,Associate,Labor & Employment,Boston,645,329.47,1950
+1073,Emerson Okafor,Associate,Finance,Chicago,745,363.1,1950
+1074,Devon Lindqvist,Associate,Life Sciences,Chicago,835,458.68,1950
+1075,Quinn Fairbanks,Associate,Bankruptcy & Restructuring,Chicago,780,413.69,1950
+1076,Blake Okafor,Associate,Litigation,New York,750,390.78,1950
+1077,Drew Valdez,Associate,Mergers & Acquisitions,New York,840,445.33,1950
+1078,Jordan Okafor,Associate,Private Equity,New York,750,385.46,1950
+1079,Quinn Hargrove,Associate,Intellectual Property,New York,680,345.06,1950
+1080,Riley Sorensen,Associate,Real Estate,Boston,635,350.95,1950
+1081,Emerson Valdez,Associate,Tax,Boston,810,423.29,1950
+1082,Rowan Sorensen,Associate,Labor & Employment,Chicago,685,357.83,1950
+1083,Jordan Nakamura,Associate,Finance,San Francisco,765,381.23,1950
+1084,Elliot Gallagher,Associate,Life Sciences,Boston,795,420.02,1950
+1085,Sasha Takahashi,Associate,Bankruptcy & Restructuring,Boston,645,355.87,1950
+1086,Hayden Montague,Associate,Litigation,Chicago,650,342.43,1950
+1087,Hayden Mbeki,Associate,Mergers & Acquisitions,"Washington, DC",825,414.19,1950
+1088,Jordan Lindqvist,Associate,Private Equity,San Francisco,805,399.34,1950
+1089,Avery Kowalski,Associate,Intellectual Property,New York,730,380.8,1950
+1090,Finley Mbeki,Associate,Real Estate,New York,690,363.8,1950
+1091,Drew Okafor,Associate,Tax,Boston,810,396.89,1950
+1092,Blake Pemberton,Associate,Labor & Employment,Chicago,660,351.43,1950
+1093,Blake Gallagher,Associate,Finance,Chicago,715,359.86,1950
+1094,Elliot Delacroix,Associate,Life Sciences,Boston,740,365.83,1950
+1095,Harper Pemberton,Associate,Bankruptcy & Restructuring,New York,775,415.96,1950
+1096,Finley Iverson,Associate,Litigation,Chicago,715,370.73,1950
+1097,Devon Montague,Associate,Mergers & Acquisitions,San Francisco,755,417.4,1950
+1098,Taylor Gallagher,Associate,Private Equity,San Francisco,725,357.05,1950
+1099,Avery Sorensen,Associate,Intellectual Property,Boston,735,379.76,1950
+1100,Parker Nakamura,Associate,Real Estate,New York,695,358.48,1950
+1101,Elliot Iverson,Paralegal,Litigation,Chicago,365,189.81,1700
+1102,Avery Gallagher,Paralegal,Mergers & Acquisitions,Boston,470,270.69,1700
+1103,Devon Montague,Paralegal,Private Equity,San Francisco,395,221.82,1700
+1104,Devon Gallagher,Paralegal,Intellectual Property,Boston,355,188.17,1700
+1105,Emerson Mbeki,Paralegal,Real Estate,Boston,325,189.03,1700
+1106,Finley Whitaker,Paralegal,Tax,Boston,415,213.92,1700
+1107,Hayden Fairbanks,Paralegal,Labor & Employment,Boston,355,204.8,1700
+1108,Devon Fairbanks,Paralegal,Finance,"Washington, DC",365,208.4,1700
+1109,Drew Fairbanks,Paralegal,Life Sciences,Boston,430,226.63,1700
+1110,Devon Ashworth,Paralegal,Bankruptcy & Restructuring,San Francisco,350,196.0,1700
+1111,Parker Brennan,Paralegal,Litigation,San Francisco,415,218.44,1700
+1112,Jordan Takahashi,Paralegal,Mergers & Acquisitions,"Washington, DC",400,223.44,1700
+1113,Jordan Ramanathan,Paralegal,Private Equity,Boston,390,226.04,1700
+1114,Parker Brennan,Paralegal,Intellectual Property,Boston,410,215.51,1700
+1115,Harper Valdez,Paralegal,Real Estate,Chicago,390,218.6,1700
+1116,Parker Okafor,Paralegal,Tax,"Washington, DC",410,219.23,1700
+1117,Elliot Sorensen,Paralegal,Labor & Employment,San Francisco,350,204.37,1700
+1118,Rowan Ashworth,Paralegal,Finance,New York,370,202.76,1700
+1119,Hayden Okafor,Paralegal,Life Sciences,Boston,380,203.29,1700
+1120,Cameron Ramanathan,Paralegal,Bankruptcy & Restructuring,San Francisco,380,206.42,1700
