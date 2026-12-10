@@ -86,7 +86,7 @@ The report has five pages:
 
 Build steps, the data model and every DAX measure are in [`powerbi/BUILD_GUIDE.md`](powerbi/BUILD_GUIDE.md) and [`powerbi/DAX_measures.md`](powerbi/DAX_measures.md).
 
-![Firm Overview](docs/images/page1_overview.png)
+![Firm Overview](docs/images/page1_overview.jpg)
 
 ## Project structure
 
